@@ -1,0 +1,19 @@
+{
+  "name": "s30-test",
+  "version": "1.0.0",
+  "description": "Tests for Live Support Chat System",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "jsonwebtoken": "^9.0.3",
+    "vitest": "^4.0.16",
+    "ws": "^8.19.0"
+  }
+}
